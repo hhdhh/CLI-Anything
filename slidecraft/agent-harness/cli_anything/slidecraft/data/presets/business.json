@@ -1,0 +1,41 @@
+{
+  "name": "business",
+  "display_name": "商务汇报",
+  "description": "商务蓝 + 强调红 / 稳健风格 / 会议汇报、项目提案、教学课件",
+  "source": "pptx skill",
+  "colors": {
+    "primary":   [0, 82, 148],
+    "secondary": [200, 40, 40],
+    "accent":    [45, 160, 80],
+    "dark":      [45, 45, 48],
+    "light":     [248, 249, 250],
+    "bg":        [255, 255, 255],
+    "white":     [255, 255, 255],
+    "light_text": [220, 220, 225],
+    "gray":      [140, 140, 140]
+  },
+  "fonts": {
+    "title":    {"name": "Arial",     "size": 36, "color": [0, 82, 148],   "bold": true},
+    "subtitle": {"name": "Arial",     "size": 20, "color": [90, 90, 90]},
+    "body":     {"name": "Arial",     "size": 18, "color": [45, 45, 48]},
+    "caption":  {"name": "Arial",     "size": 14, "color": [140, 140, 140]},
+    "chinese":  {"name": "Microsoft YaHei", "size": 18, "color": [45, 45, 48]}
+  },
+  "spacing": {
+    "margin": 70,
+    "gap": 22,
+    "card_padding": 18,
+    "line_height": 1.4
+  },
+  "rules": {
+    "visual_ratio": 0.45,
+    "max_colors": 4,
+    "colorblind_safe": false,
+    "one_idea_per_slide": true,
+    "white_space": 0.35,
+    "max_bullets": 6,
+    "prefer_sans_serif": true,
+    "content_density": "medium",
+    "dark_mode": false
+  }
+}

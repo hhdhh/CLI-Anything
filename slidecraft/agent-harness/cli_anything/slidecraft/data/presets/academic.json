@@ -1,0 +1,40 @@
+{
+  "name": "academic",
+  "display_name": "学术答辩",
+  "description": "深蓝主色 / 学术风格 / 色盲友好 / 适合论文答辩、学术会议、基金申请",
+  "source": "scientific-slides skill",
+  "colors": {
+    "primary":   [26, 60, 139],
+    "secondary": [230, 119, 51],
+    "accent":    [24, 128, 80],
+    "dark":      [34, 34, 34],
+    "light":     [245, 248, 252],
+    "bg":        [255, 255, 255],
+    "white":     [255, 255, 255],
+    "light_text": [200, 210, 220],
+    "gray":      [128, 128, 128]
+  },
+  "fonts": {
+    "title":    {"name": "Arial",     "size": 40, "color": [26, 60, 139],  "bold": true},
+    "subtitle": {"name": "Arial",     "size": 22, "color": [100, 100, 100]},
+    "body":     {"name": "Arial",     "size": 24, "color": [34, 34, 34]},
+    "caption":  {"name": "Arial",     "size": 16, "color": [128, 128, 128]},
+    "chinese":  {"name": "Microsoft YaHei", "size": 24, "color": [34, 34, 34]}
+  },
+  "spacing": {
+    "margin": 80,
+    "gap": 24,
+    "card_padding": 20,
+    "line_height": 1.5
+  },
+  "rules": {
+    "visual_ratio": 0.65,
+    "max_colors": 5,
+    "colorblind_safe": true,
+    "one_idea_per_slide": true,
+    "white_space": 0.4,
+    "max_bullets": 6,
+    "prefer_sans_serif": true,
+    "dark_mode": false
+  }
+}

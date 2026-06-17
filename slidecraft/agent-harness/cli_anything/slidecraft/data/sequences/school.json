@@ -1,0 +1,8 @@
+{
+  "name": "school",
+  "display_name": "学校介绍",
+  "description": "学校/机构介绍 (14页), 视觉 55%",
+  "rules": {"max_slides": 14, "visual_ratio": 0.55},
+  "slides": ["cover", "toc", "overview", "timeline", "three_col",
+             "grid_cards", "quadrant", "stats", "closing"]
+}
