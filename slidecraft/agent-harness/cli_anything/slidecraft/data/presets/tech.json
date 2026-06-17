@@ -1,0 +1,41 @@
+{
+  "name": "tech",
+  "display_name": "科技极简",
+  "description": "近黑 + 亮青 / 暗色模式 / 3 色极简 / 科技产品发布、AI/技术演示、数据报告",
+  "source": "现代科技设计",
+  "colors": {
+    "primary":   [15, 20, 35],
+    "secondary": [0, 200, 255],
+    "accent":    [255, 100, 60],
+    "dark":      [15, 20, 35],
+    "light":     [240, 242, 245],
+    "bg":        [15, 20, 35],
+    "white":     [255, 255, 255],
+    "light_text": [160, 180, 200],
+    "gray":      [120, 130, 150]
+  },
+  "fonts": {
+    "title":    {"name": "Arial",     "size": 44, "color": [255, 255, 255], "bold": true},
+    "subtitle": {"name": "Arial",     "size": 20, "color": [160, 180, 200]},
+    "body":     {"name": "Arial",     "size": 20, "color": [255, 255, 255]},
+    "caption":  {"name": "Arial",     "size": 14, "color": [120, 130, 150]},
+    "chinese":  {"name": "Microsoft YaHei", "size": 20, "color": [255, 255, 255]}
+  },
+  "spacing": {
+    "margin": 100,
+    "gap": 30,
+    "card_padding": 24,
+    "line_height": 1.6
+  },
+  "rules": {
+    "visual_ratio": 0.55,
+    "max_colors": 3,
+    "colorblind_safe": true,
+    "one_idea_per_slide": true,
+    "white_space": 0.5,
+    "max_bullets": 4,
+    "prefer_sans_serif": true,
+    "dark_mode": true,
+    "content_density": "low"
+  }
+}

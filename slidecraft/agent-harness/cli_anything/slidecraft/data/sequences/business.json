@@ -1,0 +1,8 @@
+{
+  "name": "business",
+  "display_name": "商务汇报",
+  "description": "商务汇报 (8-15页), 视觉 50%",
+  "rules": {"max_slides": 15, "visual_ratio": 0.5},
+  "slides": ["cover", "toc", "overview", "stats", "three_col",
+             "pipeline", "grid_cards", "data_table", "closing"]
+}

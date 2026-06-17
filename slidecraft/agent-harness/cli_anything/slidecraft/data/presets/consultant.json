@@ -1,0 +1,42 @@
+{
+  "name": "consultant",
+  "display_name": "咨询顾问",
+  "description": "深蓝 + 亮青 / 网格布局 / 商业计划书、咨询报告、年度汇报",
+  "source": "pptx-from-layouts skill",
+  "colors": {
+    "primary":   [0, 51, 102],
+    "secondary": [0, 168, 232],
+    "accent":    [255, 140, 0],
+    "dark":      [33, 33, 33],
+    "light":     [242, 246, 250],
+    "bg":        [255, 255, 255],
+    "white":     [255, 255, 255],
+    "light_text": [230, 240, 250],
+    "gray":      [140, 140, 140]
+  },
+  "fonts": {
+    "title":    {"name": "Arial",     "size": 36, "color": [0, 51, 102],   "bold": true},
+    "subtitle": {"name": "Arial",     "size": 20, "color": [80, 80, 80]},
+    "body":     {"name": "Arial",     "size": 18, "color": [33, 33, 33]},
+    "caption":  {"name": "Arial",     "size": 14, "color": [140, 140, 140]},
+    "chinese":  {"name": "Microsoft YaHei", "size": 18, "color": [33, 33, 33]}
+  },
+  "spacing": {
+    "margin": 60,
+    "gap": 20,
+    "card_padding": 16,
+    "line_height": 1.4
+  },
+  "rules": {
+    "visual_ratio": 0.5,
+    "max_colors": 4,
+    "colorblind_safe": false,
+    "one_idea_per_slide": true,
+    "white_space": 0.4,
+    "max_bullets": 5,
+    "prefer_sans_serif": true,
+    "grid_layout": true,
+    "content_density": "medium",
+    "dark_mode": false
+  }
+}

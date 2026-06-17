@@ -1,0 +1,9 @@
+{
+  "name": "defense",
+  "display_name": "论文答辩",
+  "description": "论文答辩 (45-65页), 视觉 60%, 完整论证 + 致谢",
+  "rules": {"max_slides": 65, "visual_ratio": 0.6},
+  "slides": ["cover", "toc", "overview", "timeline", "quadrant",
+             "content_image", "pipeline", "data_table", "stats",
+             "quadrant", "timeline", "stats", "closing"]
+}

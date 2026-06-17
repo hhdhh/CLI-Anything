@@ -1,0 +1,9 @@
+{
+  "name": "conference",
+  "display_name": "学术会议",
+  "description": "学术会议演讲 (12-20页), 视觉 65%, 1-2 个核心发现",
+  "rules": {"max_slides": 20, "visual_ratio": 0.65, "key_findings": 2},
+  "slides": ["cover", "toc", "overview", "timeline", "quadrant",
+             "grid_cards", "stats", "pipeline", "data_table",
+             "content_image", "quadrant", "timeline", "stats", "closing"]
+}
